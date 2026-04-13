@@ -1,0 +1,15 @@
+# 隐私文件 - 绝不提交
+.notion_key
+.notion_expense_cache.json
+MEMORY.md
+memory/
+BOOTSTRAP.md
+
+# 临时文件
+*.json
+!package.json
+
+# 系统文件
+.openclaw/
+.consolidate-state.json
+.skills_store_lock.json
